@@ -60,6 +60,6 @@
   },
   "devDependencies": {
     "@vscode/test-electron": "^2.4.1",
-    "@vscode/vsce": "^3.2.1"
+    "@vscode/vsce": "^4.1.1"
   }
 }
